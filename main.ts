@@ -17,7 +17,7 @@ import { runBot, type OrderInput } from './vendor/makefun-bot.ts';
 // ---------------------------------------------------------------- parameters
 const P = {
   // entry: a genuine inflow burst, broadly based, mid-curve, near its high
-  burstNetSol: 4.5, // net inflow over the last 60 slots
+  burstNetSol: 6.0, // net inflow over the last 60 slots
   burstWindow: 60,
   minBuyers: 12, // distinct buyers inside the burst window
   maxBuyerShare: 0.35, // no single wallet may dominate gross buys
@@ -31,10 +31,10 @@ const P = {
   minTicketSol: 0.035,
   capFracOfReserve: 0.01, // the harness caps one reply's buys at 1% of reserve
   // pyramiding: add only into proven strength, still near the high, flow up
-  pyr1At: 0.18,
-  pyr1Sol: 0.17,
-  pyr2At: 0.4,
-  pyr2Sol: 0.26,
+  pyr1At: 0.25,
+  pyr1Sol: 0.09,
+  pyr2At: 0.5,
+  pyr2Sol: 0.14,
   pyrDepthFrac: 0.72, // a pyramid ticket may use at most 72% of the 1% cap
   pyrNearHigh: 0.92,
   maxCostPerCoinSol: 0.7,
@@ -74,7 +74,7 @@ const P = {
   probeReserveMaxSol: 70,
   probeNearHigh: 0.85,
   probeMinAgeSlots: 30,
-  probeMaxConcurrent: 2,
+  probeMaxConcurrent: 1,
   probeDeadHoldSlots: 450,
   lateProbeBurstSol: 0.8,
   lateProbeMinBuyers: 4,
@@ -423,7 +423,7 @@ await runBot({
     let freeSol = Number(state.freeCashLamports()) / SOL;
 
     // pace: one round trip per 15 minutes of segment keeps 20 in reach by 5h
-    const paceNeed = Math.min(22, Math.floor(segElapsed / 900));
+    const paceNeed = Math.min(18, Math.floor(segElapsed / 1200));
     const paceHave = segmentRt.size + state.positions.size;
     const lagging = segElapsed > 900 && paceHave < paceNeed;
     const lateLagging = segElapsed > 14400 && segmentRt.size + state.positions.size < 20;
