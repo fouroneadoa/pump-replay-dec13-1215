@@ -19,7 +19,7 @@ const P = {
   // entry: a genuine inflow burst, broadly based, mid-curve, near its high
   burstNetSol: 6.0, // net inflow over the last 60 slots
   burstWindow: 60,
-  minBuyers: 16, // distinct buyers inside the burst window
+  minBuyers: 12, // distinct buyers inside the burst window
   maxBuyerShare: 0.35, // no single wallet may dominate gross buys
   maxSellShare: 0.45, // gross sells vs gross buys inside the window
   reserveMinSol: 16,
@@ -27,7 +27,7 @@ const P = {
   nearHigh: 0.9, // price at least this fraction of the recent high
   highWindow: 300,
   minAgeSlots: 50,
-  startSol: 0.04,
+  startSol: 0.055,
   minTicketSol: 0.035,
   capFracOfReserve: 0.01, // the harness caps one reply's buys at 1% of reserve
   // pyramiding: add only into proven strength, still near the high, flow up
