@@ -32,9 +32,9 @@ const P = {
   capFracOfReserve: 0.01, // the harness caps one reply's buys at 1% of reserve
   // pyramiding: add only into proven strength, still near the high, flow up
   pyr1At: 0.18,
-  pyr1Sol: 0.17,
+  pyr1Sol: 0,
   pyr2At: 0.4,
-  pyr2Sol: 0.26,
+  pyr2Sol: 0,
   pyrDepthFrac: 0.72, // a pyramid ticket may use at most 72% of the 1% cap
   pyrNearHigh: 0.92,
   maxCostPerCoinSol: 0.7,
