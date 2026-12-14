@@ -32,9 +32,9 @@ const P = {
   capFracOfReserve: 0.01, // the harness caps one reply's buys at 1% of reserve
   // pyramiding: add only into proven strength, still near the high, flow up
   pyr1At: 0.18,
-  pyr1Sol: 0,
+  pyr1Sol: 0.17,
   pyr2At: 0.4,
-  pyr2Sol: 0,
+  pyr2Sol: 0.26,
   pyrDepthFrac: 0.72, // a pyramid ticket may use at most 72% of the 1% cap
   pyrNearHigh: 0.92,
   maxCostPerCoinSol: 0.7,
@@ -74,7 +74,7 @@ const P = {
   probeReserveMaxSol: 70,
   probeNearHigh: 0.85,
   probeMinAgeSlots: 30,
-  probeMaxConcurrent: 0,
+  probeMaxConcurrent: 2,
   probeDeadHoldSlots: 450,
   lateProbeBurstSol: 0.8,
   lateProbeMinBuyers: 4,
@@ -84,7 +84,7 @@ const P = {
   noEntryAfterSec: 19800, // last 30 min of a 6h segment: no fresh risk
   flattenAfterSec: 20700, // last 15 min: bank everything, end flat
   // slippage tolerance (bps): entries strict-ish, exits must get out
-  buySlippageBps: 1200,
+  buySlippageBps: 400,
   trimSlippageBps: 1500,
   exitSlippageBps: 5000,
 };
