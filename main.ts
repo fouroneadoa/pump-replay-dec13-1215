@@ -27,7 +27,7 @@ const P = {
   nearHigh: 0.9, // price at least this fraction of the recent high
   highWindow: 300,
   minAgeSlots: 50,
-  startSol: 0.055,
+  startSol: 0.04,
   minTicketSol: 0.035,
   capFracOfReserve: 0.01, // the harness caps one reply's buys at 1% of reserve
   // pyramiding: add only into proven strength, still near the high, flow up
