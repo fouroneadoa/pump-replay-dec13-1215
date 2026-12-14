@@ -49,16 +49,16 @@ const P = {
   ],
   sellCooldownSlots: 8,
   // exits
-  fastFailAt: -0.06,
-  fastFailSlots: 35,
-  stopAt: -0.16,
+  fastFailAt: -0.1,
+  fastFailSlots: 50,
+  stopAt: -0.22,
   trailPeak1: 0.5, // peak return that arms a tight trail
-  trailDrop1: 0.18, // fall from peak price that ends the ride
+  trailDrop1: 0.25, // fall from peak price that ends the ride
   trailPeak2: 0.25,
-  trailDrop2: 0.24,
+  trailDrop2: 0.32,
   gradTrimReserveSol: 68, // halve before graduation (~85 SOL reserve)
   gradExitReserveSol: 78,
-  deadHoldSlots: 900, // no progress + no inflow by then: leave
+  deadHoldSlots: 1500, // no progress + no inflow by then: leave
   deadReturn: 0.05,
   maxHoldSlots: 2600,
   hardHoldSlots: 6000,
