@@ -31,10 +31,10 @@ const P = {
   minTicketSol: 0.035,
   capFracOfReserve: 0.01, // the harness caps one reply's buys at 1% of reserve
   // pyramiding: add only into proven strength, still near the high, flow up
-  pyr1At: 0.25,
-  pyr1Sol: 0.09,
-  pyr2At: 0.5,
-  pyr2Sol: 0.14,
+  pyr1At: 0.18,
+  pyr1Sol: 0.17,
+  pyr2At: 0.4,
+  pyr2Sol: 0.26,
   pyrDepthFrac: 0.72, // a pyramid ticket may use at most 72% of the 1% cap
   pyrNearHigh: 0.92,
   maxCostPerCoinSol: 0.7,
@@ -42,10 +42,10 @@ const P = {
   buyCooldownSlots: 10,
   // banking trims: sell slices early and often; banking beats riding
   trims: [
-    { at: 0.25, frac: 0.25 },
-    { at: 0.6, frac: 0.3 },
-    { at: 1.2, frac: 0.4 },
-    { at: 2.5, frac: 0.5 },
+    { at: 0.15, frac: 0.2 },
+    { at: 0.35, frac: 0.3 },
+    { at: 0.8, frac: 0.4 },
+    { at: 1.6, frac: 0.5 },
   ],
   sellCooldownSlots: 8,
   // exits
