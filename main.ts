@@ -17,7 +17,7 @@ import { runBot, type OrderInput } from './vendor/makefun-bot.ts';
 // ---------------------------------------------------------------- parameters
 const P = {
   // entry: a genuine inflow burst, broadly based, mid-curve, near its high
-  burstNetSol: 4.5, // net inflow over the last 60 slots
+  burstNetSol: 6.0, // net inflow over the last 60 slots
   burstWindow: 60,
   minBuyers: 12, // distinct buyers inside the burst window
   maxBuyerShare: 0.35, // no single wallet may dominate gross buys
