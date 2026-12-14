@@ -23,7 +23,7 @@ const P = {
   maxBuyerShare: 0.35, // no single wallet may dominate gross buys
   maxSellShare: 0.45, // gross sells vs gross buys inside the window
   reserveMinSol: 16,
-  reserveMaxSol: 40,
+  reserveMaxSol: 34,
   nearHigh: 0.9, // price at least this fraction of the recent high
   highWindow: 300,
   minAgeSlots: 50,
