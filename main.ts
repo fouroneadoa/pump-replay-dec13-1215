@@ -42,26 +42,26 @@ const P = {
   buyCooldownSlots: 10,
   // banking trims: sell slices early and often; banking beats riding
   trims: [
-    { at: 0.15, frac: 0.2 },
-    { at: 0.35, frac: 0.3 },
-    { at: 0.8, frac: 0.4 },
-    { at: 1.6, frac: 0.5 },
+    { at: 0.25, frac: 0.25 },
+    { at: 0.6, frac: 0.3 },
+    { at: 1.2, frac: 0.4 },
+    { at: 2.5, frac: 0.5 },
   ],
   sellCooldownSlots: 8,
   // exits
-  fastFailAt: -0.5,
+  fastFailAt: -0.14,
   fastFailSlots: 50,
-  stopAt: -0.4,
+  stopAt: -0.3,
   trailPeak1: 0.5, // peak return that arms a tight trail
-  trailDrop1: 0.4, // fall from peak price that ends the ride
+  trailDrop1: 0.32, // fall from peak price that ends the ride
   trailPeak2: 0.25,
-  trailDrop2: 0.5,
+  trailDrop2: 0.4,
   gradTrimReserveSol: 68, // halve before graduation (~85 SOL reserve)
   gradExitReserveSol: 78,
-  deadHoldSlots: 3600, // no progress + no inflow by then: leave
+  deadHoldSlots: 2400, // no progress + no inflow by then: leave
   deadReturn: 0.05,
-  maxHoldSlots: 6000,
-  hardHoldSlots: 9000,
+  maxHoldSlots: 4000,
+  hardHoldSlots: 6000,
   reentryCooldownSlots: 600,
   reentryBurstSol: 6,
   maxEntriesPerCoin: 2,
